@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Render output (the committed entry.png is kept)
+/output/
+out/
+*.log
